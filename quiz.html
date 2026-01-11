@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Système Linux</title>
+    <link rel="stylesheet" href="./css/quiz.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+
+<h1>Quiz Système & Linux</h1>
+
+<div class="question-container" id="q1">
+    <div class="question-title">1. Dans la liste suivante, quelle proposition n'est pas un objectif de l'assurance qualité d'une distribution ?</div>
+    <div class="options">
+        <label><input type="radio" name="q1" value="wrong"> Haute disponibilité</label>
+        <label><input type="radio" name="q1" value="correct"> Publication fréquente des nouvelles versions des applications</label>
+        <label><input type="radio" name="q1" value="wrong"> Continuité de service</label>
+        <label><input type="radio" name="q1" value="wrong"> Appliquer les correctifs de sécurité automatiquement</label>
+    </div>
+    <button class="btn-check" onclick="checkQ1()">Vérifier</button>
+    <div class="feedback" id="feedback-q1"></div>
+</div>
+
+<div class="question-container" id="q2">
+    <div class="question-title">2. Quelles sont les noms des couches de modélisation absentes de la représentation d'un conteneur système ? (Choisir deux réponses)</div>
+    <div class="options">
+        <label><input type="checkbox" name="q2" value="correct"> Kernel</label>
+        <label><input type="checkbox" name="q2" value="correct"> Transport</label>
+        <label><input type="checkbox" name="q2" value="wrong"> Application</label>
+        <label><input type="checkbox" name="q2" value="wrong"> Shell</label>
+    </div>
+    <button class="btn-check" onclick="checkQ2()">Vérifier</button>
+    <div class="feedback" id="feedback-q2"></div>
+</div>
+
+<div class="question-container" id="q3">
+    <div class="question-title">3. Quels sont les éléments associés dans la définition d'une distribution GNU/Linux ?</div>
+    <div class="options">
+        <label><input type="radio" name="q3" value="correct"> noyau, shells et applications sous forme de paquets</label>
+        <label><input type="radio" name="q3" value="wrong"> shells et applications sous forme binaire</label>
+        <label><input type="radio" name="q3" value="wrong"> shells et application sous forme de sources à compiler sur le système hôte</label>
+        <label><input type="radio" name="q3" value="wrong"> noyau et applications sous forme binaire sans élément de configuration</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q3', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q3"></div>
+</div>
+
+<div class="question-container" id="q4">
+    <div class="question-title">4. Quelle est la proposition qui caractérise le mieux la différence entre une machine virtuelle et un conteneur ?</div>
+    <div class="options">
+        <label><input type="radio" name="q4" value="correct"> Une machine virtuelle consomme beaucoup plus de ressources sur le système hôte qu'un conteneur sachant qu'elle comprend nécessairement les couches d'un système complet : kernel, Shell et application</label>
+        <label><input type="radio" name="q4" value="wrong"> Un conteneur consomme beaucoup plus de ressources sur le système hôte qu'une machine virtuelle sachant qu'il comprend les trois couches : kernel, Shell et application</label>
+        <label><input type="radio" name="q4" value="wrong"> Il n'y a aucune différence technique, c'est une question de terminologie marketing</label>
+        <label><input type="radio" name="q4" value="wrong"> Une machine virtuelle est plus simple à copier ou déplacer dans une infrastructure réseau dans la mesure où elle correspond à un fichier image unique du point de vue du système hôte</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q4', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q4"></div>
+</div>
+
+<div class="question-container" id="q5">
+    <div class="question-title">5. Quelles sont les caractéristiques de la para-virtualisation avec hyperviseur ?</div>
+    <div class="options">
+        <label><input type="checkbox" name="q5" value="wrong"> Performances limitées</label>
+        <label><input type="checkbox" name="q5" value="wrong"> Émulation du matériel dans l'espace utilisateur</label>
+        <label><input type="checkbox" name="q5" value="correct"> Communication directe entre machine virtuelle et matériel du système hôte</label>
+        <label><input type="checkbox" name="q5" value="correct"> Performances identiques entre système hôte et système virtualisé</label>
+    </div>
+    <button class="btn-check" onclick="checkQ5()">Vérifier</button>
+    <div class="feedback" id="feedback-q5"></div>
+</div>
+
+<div class="question-container" id="q6">
+    <div class="question-title">6. Debian rejette le principe de "sécurité par l'obscurité".</div>
+    <div class="options">
+        <label><input type="radio" name="q6" value="correct"> Vrai</label>
+        <label><input type="radio" name="q6" value="wrong"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q6', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q6"></div>
+</div>
+
+<div class="question-container" id="q7">
+    <div class="question-title">7. Quel est l'objectif du déploiement continu ?</div>
+    <div class="options">
+        <label><input type="radio" name="q7" value="wrong"> Déposer souvent le code source dans un système de contrôle de version.</label>
+        <label><input type="radio" name="q7" value="wrong"> Automatiser le processus de publication du logiciel.</label>
+        <label><input type="radio" name="q7" value="wrong"> Déposer souvent le code binaire dans un système de contrôle de version de façon à livrer le code source plus souvent.</label>
+        <label><input type="radio" name="q7" value="correct"> Automatiser complètement l’intégration et la livraison des applications sous forme de paquets.</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q7', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q7"></div>
+</div>
+
+<div class="question-container" id="q8">
+    <div class="question-title">8. Quelles sont les deux conditions qui ont permis au Logiciel Libre de se développer et de se diffuser largement ?</div>
+    <div class="options">
+        <label><input type="checkbox" name="q8" value="wrong"> La diffusion des Logiciels Libres sous forme binaire garantit que les hackers n'ont aucune connaissance des bugs ; ce qui garantit une meilleure sécurité.</label>
+        <label><input type="checkbox" name="q8" value="wrong"> Le projet GNU a développé un chaîne de développement complète qui a permis de vendre des binaires sous licence libre et générer d'énormes profits</label>
+        <label><input type="checkbox" name="q8" value="correct"> À l'origine il était interdit à la société AT&T de diffuser des codes binaires. C'est ainsi qu'a émergé l'idée de diffuser le système Unix sous forme de code source</label>
+        <label><input type="checkbox" name="q8" value="correct"> La diffusion du Logiciel Libre sous forme de code source améliore considérablement la qualité puisque la population des développeurs ayant la possibilité de corriger les bugs est très nettement supérieure à celle des autres mode de diffusion</label>
+        <label><input type="checkbox" name="q8" value="wrong"> En diffusant des programmes binaires déjà compilés, les utilisateurs ont trouvé beaucoup plus pratique d'adopter les Logiciels Libres</label>
+    </div>
+    <button class="btn-check" onclick="checkQ8()">Vérifier</button>
+    <div class="feedback" id="feedback-q8"></div>
+</div>
+
+<div class="question-container" id="q9">
+    <div class="question-title">9. Le principe de conception des micro-services veut qu'un conteneur corresponde à une application unique et que les données de cette application soient stockées sur un volume extérieur à ce conteneur.</div>
+    <div class="options">
+        <label><input type="radio" name="q9" value="correct"> Vrai</label>
+        <label><input type="radio" name="q9" value="wrong"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q9', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q9"></div>
+</div>
+
+<div class="question-container" id="q10">
+    <div class="question-title">10. Quels sont les principes du copyleft ? (Choisir au moins une réponse)</div>
+    <div class="options">
+        <label><input type="checkbox" name="q10" value="correct"> Appliquer un copyright sur le logiciel</label>
+        <label><input type="checkbox" name="q10" value="correct"> Fixer les conditions de distribution</label>
+        <label><input type="checkbox" name="q10" value="wrong"> Autoriser la création de versions propriétaires</label>
+        <label><input type="checkbox" name="q10" value="wrong"> Restreindre les conditions de redistribution</label>
+    </div>
+    <button class="btn-check" onclick="checkQ10()">Vérifier</button>
+    <div class="feedback" id="feedback-q10"></div>
+</div>
+
+<div class="question-container" id="q11">
+    <div class="question-title">11. Dans quel répertoire sont stockés tous les éléments de configuration du client SSH quel que soit le système d'exploitation utilisé ?</div>
+    <div class="options">
+        <label><input type="radio" name="q11" value="wrong"> Le répertoire nommé <code>.ssh</code> placé sous le répertoire <code>C:\ProgramData\</code></label>
+        <label><input type="radio" name="q11" value="wrong"> Le répertoire nommé <code>/etc/ssh/sshd_config.d</code> placé sous le répertoire utilisateur</label>
+        <label><input type="radio" name="q11" value="wrong"> Le répertoire nommé <code>sshd_config</code> placé au niveau <code>%programdata%\ssh\sshd_config</code></label>
+        <label><input type="radio" name="q11" value="correct"> Le répertoire nommé <code>.ssh</code> placé sous le répertoire utilisateur</label>
+        <label><input type="radio" name="q11" value="wrong"> Le répertoire nommé <code>.ssh</code> placé sous le répertoire <code>/etc/ssh/sshd_config.d</code></label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q11', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q11"></div>
+</div>
+
+<div class="question-container" id="q12">
+    <div class="question-title">12. Quelle est la proposition qui décrit le mieux la différence entre les hyperviseurs de type 1 & 2 ?</div>
+    <div class="options">
+        <label><input type="radio" name="q12" value="wrong"> Le seul hyperviseur de type 1 disponible est VMware ESX fourni par EMC et le seul hyperviseur de type 2 disponible est Hyper-V fourni par Microsoft.</label>
+        <label><input type="radio" name="q12" value="wrong"> La différence entre les deux types d'hyperviseurs est purement marketing et dépend de l'entreprise qui les produit.</label>
+        <label><input type="radio" name="q12" value="wrong"> Par définition, un hyperviseur de type 2 offre au gestionnaire de virtualisation un accès direct au matériel tandis qu'un hyperviseur de type 1 dispose d'un système d'exploitation propre qui offre des services en plus de la virtualisation.</label>
+        <label><input type="radio" name="q12" value="correct"> Par définition, un hyperviseur de type 1 offre au gestionnaire de virtualisation un accès direct au matériel tandis qu'un hyperviseur de type 2 dispose d'un système d'exploitation propre qui offre des services en plus de la virtualisation.</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q12', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q12"></div>
+</div>
+
+<div class="question-container" id="q13">
+    <div class="question-title">13. Le terme <b><i>devops</i></b> est associé à la fusion des métiers de développeur et d'administrateur système. C'est l'augmentation du nombre de systèmes à administrer qui pousse à une automatisation des tâches d'administration, et donc à programmer ces tâches.</div>
+    <div class="options">
+        <label><input type="radio" name="q13" value="correct"> Vrai</label>
+        <label><input type="radio" name="q13" value="wrong"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q13', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q13"></div>
+</div>
+
+<div class="question-container" id="q14">
+    <div class="question-title">14. Quelle est la caractéristique propre à X11 qui est aujourd'hui totalement d'actualité ?</div>
+    <div class="options">
+        <label><input type="radio" name="q14" value="wrong"> Il permet le "keylogging", où n'importe quel programme peut lire ce qui se passe dans d'autres fenêtres ouvertes. C'est une fonction très utile pour le copier/coller.</label>
+        <label><input type="radio" name="q14" value="wrong"> La bibliothèque X11 contient de nombreux composants hérités dans son code, ce qui rend le développement beaucoup plus facile que sur un système monolithique comme Microsoft Windows.</label>
+        <label><input type="radio" name="q14" value="wrong"> Le protocole X11 n'a pas été révisé depuis plus de 30 ans, ce qui, du point de vue sécurité est un gage de qualité.</label>
+        <label><input type="radio" name="q14" value="correct"> Le protocole X est un protocole réseau</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q14', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q14"></div>
+</div>
+
+<div class="question-container" id="q15">
+    <div class="question-title">15. Quel est le rôle de la commande ssh-keygen ?</div>
+    <div class="options">
+        <label><input type="radio" name="q15" value="wrong"> La commande ssh-keygen est un script qui permet de transférer de façon sécurisée la clé publique d'un utilisateur d'un hôte à l'autre.</label>
+        <label><input type="radio" name="q15" value="wrong"> La commande ssh-keygen est un outil qui permet de collecter les clés publiques d'hôtes à destination d'un utilisateur.</label>
+        <label><input type="radio" name="q15" value="wrong"> La commande ssh-keygen est un programme qui conserve en mémoire et dans une variable d'environnement la clé publique d'un utilisateur.</label>
+        <label><input type="radio" name="q15" value="correct"> La commande ssh-keygen permet de générer, de gérer et de convertir des jeux de clés publiques/privées pour SSH.</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q15', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q15"></div>
+</div>
+
+<div class="question-container" id="q16">
+    <div class="question-title">16. La licence d'un projet open source ne doit pas exiger que tous les autres programmes distribués via le même support soient des logiciels open source.</div>
+    <div class="options">
+        <label><input type="radio" name="q16" value="correct"> Vrai</label>
+        <label><input type="radio" name="q16" value="wrong"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q16', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q16"></div>
+</div>
+
+<div class="question-container" id="q17">
+    <div class="question-title">
+        17. Que représentent les fichiers avec l'extension <b>.qcow2</b> dans la liste ci-dessous ?
+        <pre>
+ls -lAh $HOME/masters/*.qcow2
+-rw-r--r-- 1 latu kvm 2,3G  3 janv. 09:18 /home/etudianttest/masters/c8000v-universalk9.17.13.01a.qcow2
+-rw-r--r-- 1 latu kvm 1,3G 30 nov.  18:23 /home/etudianttest/masters/csr1000v-universalk9.17.03.08a-serial.efi.qcow2
+-rw-r--r-- 1 latu kvm 2,1G 10 janv. 08:38 /home/etudianttest/masters/debian-testing-amd64.qcow2
+-rw-r--r-- 1 latu kvm  13G  5 janv. 16:39 /home/etudianttest/masters/kali-linux.qcow2
+-rw-r--r-- 1 latu kvm 4,4G  2 oct.  09:21 /home/etudianttest/masters/nexus9300v64.10.4.1.F.qcow2
+-rw-r--r-- 1 latu kvm 4,4G  2 oct.  09:22 /home/etudianttest/masters/nexus9500v64.10.4.1.F.qcow2
+-rw-r--r-- 1 latu kvm 3,1G 26 nov.  18:18 /home/etudianttest/masters/ubuntu-20.04-server.qcow2
+-rw-r--r-- 1 latu kvm  12G  5 janv. 11:37 /home/etudianttest/masters/ubuntu-23.10-desktop.qcow2
+-rw-r--r-- 1 latu kvm 7,4G  5 janv. 16:45 /home/etudianttest/masters/ubuntu-23.10-devnet.qcow2
+-rw-r--r-- 1 latu kvm 6,6G  5 janv. 16:51 /home/etudianttest/masters/ubuntu-23.10-server.qcow2
+-rw-r--r-- 1 latu kvm  26G  3 janv. 14:35 /home/etudianttest/masters/win10.qcow2
+-rw-r--r-- 1 latu kvm  23G  3 janv. 19:44 /home/etudianttest/masters/win11-mac.qcow2
+-rw-r--r-- 1 latu kvm  28G  3 janv. 18:45 /home/etudianttest/masters/win11.qcow2
+-rw-r--r-- 1 latu kvm  11G  4 déc.  20:37 /home/etudianttest/masters/win22-server.qcow2
+        </pre>
+        
+    </div>
+    <div class="options">
+        <label><input type="radio" name="q17" value="wrong"> Ils correspondent au stockage instantané (snapshot) de la mémoire vive des machines virtuelles sur un système hyperviseur. À chaque instanciation, on récupère l'état précédent du système.</label>
+        <label><input type="radio" name="q17" value="wrong"> Ils correspondent aux images d'installation des différents systèmes virtualisés sur un hyperviseur de type 2. À chaque instanciation de machine virtuelle, le système est installé à partir d'un disque vierge.</label>
+        <label><input type="radio" name="q17" value="correct"> Ils sont utilisés pour créer des images de disque virtuelles qui sont utilisées pour stocker les systèmes de fichiers des machines virtuelles. Ils peuvent également être utilisés pour créer des snapshots de machines virtuelles, ce qui permet de revenir à un état antérieur de la machine virtuelle.</label>
+        <label><input type="radio" name="q17" value="wrong"> Ils contiennent l'ensemble des paramètres de configuration des machines virtuelles sur un système hyperviseur de type 1. Ils permettent de reconstruire une machine virtuelle à jour lors de l'instanciation.</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q17', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q17"></div>
+</div>
+
+<div class="question-container" id="q18">
+    <div class="question-title">18. Quel est un exemple d'hyperviseur de type 1 ?</div>
+    <div class="options">
+        <label><input type="radio" name="q18" value="wrong"> KVM + Open vSwitch</label>
+        <label><input type="radio" name="q18" value="correct"> VMware ESX</label>
+        <label><input type="radio" name="q18" value="wrong"> Docker</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q18', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q18"></div>
+</div>
+
+<div class="question-container" id="q19">
+    <div class="question-title">19. Quelles sont les caractéristiques du processus de développement du noyau Linux ? (Choisir au moins une réponse)</div>
+    <div class="options">
+        <label><input type="checkbox" name="q19" value="correct"> Collaboratif et ouvert</label>
+        <label><input type="checkbox" name="q19" value="wrong"> Cycle de publication basé sur les fonctionnalités</label>
+        <label><input type="checkbox" name="q19" value="correct"> Cycle de publication basé sur le temps</label>
+        <label><input type="checkbox" name="q19" value="wrong"> Développement fermé et propriétaire</label>
+    </div>
+    <button class="btn-check" onclick="checkQ19()">Vérifier</button>
+    <div class="feedback" id="feedback-q19"></div>
+</div>
+
+<div class="question-container" id="q20">
+    <div class="question-title">20. Quelles sont les caractéristiques des conteneurs système (Incus) ? (Choisir au moins une réponse)</div>
+    <div class="options">
+        <label><input type="checkbox" name="q20" value="wrong"> Une application par conteneur</label>
+        <label><input type="checkbox" name="q20" value="correct"> Pile d'applications hébergées</label>
+        <label><input type="checkbox" name="q20" value="correct"> Coût d'administration système complet</label>
+        <label><input type="checkbox" name="q20" value="correct"> Système de fichiers complet sans noyau</label>
+    </div>
+    <button class="btn-check" onclick="checkQ20()">Vérifier</button>
+    <div class="feedback" id="feedback-q20"></div>
+</div>
+
+<div class="question-container" id="q21">
+    <div class="question-title">21. Quel est le rôle du fichier de configuration SSH client $HOME/.ssh/config ? (Choisir au moins une réponse)</div>
+    <div class="options">
+        <label><input type="checkbox" name="q21" value="wrong"> Le fichier $HOME/.ssh/config sert à définir la liste des fonctions utilisées sur un serveur SSH.</label>
+        <label><input type="checkbox" name="q21" value="correct"> Le fichier $HOME/.ssh/config permet de définir des redirections de ports pour accéder à différents services. Cette fonction assure un accès temporaire aux services conditionné par l'authentification SSH.</label>
+        <label><input type="checkbox" name="q21" value="wrong"> Le fichier $HOME/.ssh/config sert à choisir la clé secrète du serveur SSH sur lequel on souhaite se connecter.</label>
+        <label><input type="checkbox" name="q21" value="correct"> Le fichier $HOME/.ssh/config sert à personnaliser et simplifier les connexions SSH en créant des jeux de paramètres pour une ou plusieurs destinations.</label>
+        <label><input type="checkbox" name="q21" value="wrong"> Le fichier $HOME/.ssh/config ne sert à rien. C'est le fichier /etc/ssh/config qui sert à définir les paramètres de connexion SSH propres à un utilisateur.</label>
+    </div>
+    <button class="btn-check" onclick="checkQ21()">Vérifier</button>
+    <div class="feedback" id="feedback-q21"></div>
+</div>
+
+<div class="question-container" id="q22">
+    <div class="question-title">22. Quel est le rôle principal de GRUB dans l'initialisation système ?</div>
+    <div class="options">
+        <label><input type="radio" name="q22" value="wrong"> Gérer les permissions de fichiers et autres objets du système</label>
+        <label><input type="radio" name="q22" value="correct"> Gérer de l'amorçage</label>
+        <label><input type="radio" name="q22" value="wrong"> Gérer le formatage d'un système de fichiers</label>
+        <label><input type="radio" name="q22" value="wrong"> Gérer les services utilisateur</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q22', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q22"></div>
+</div>
+
+<div class="question-container" id="q23">
+    <div class="question-title">23. Faites correspondre les commandes et les traitements</div>
+    <div>
+        <p>
+            sudo apt 
+            <select id="q23-1">
+                <option value="">   </option>
+                <option value="update">update</option>
+                <option value="upgrade">upgrade</option>
+                <option value="clean">clean</option>
+                <option value="autoremove">autoremove</option>
+            </select> 
+            -- Mise à jour du catalogue et calcul de l'arbre des dépendances
+        </p>
+        <p>
+            sudo apt 
+            <select id="q23-2">
+                <option value="">   </option>
+                <option value="update">update</option>
+                <option value="upgrade">upgrade</option>
+                <option value="clean">clean</option>
+                <option value="autoremove">autoremove</option>
+            </select>
+            -- Téléchargement et installation des paquets à mettre à jour
+        </p>
+        <p>
+            sudo apt 
+            <select id="q23-3">
+                <option value="">   </option>
+                <option value="update">update</option>
+                <option value="upgrade">upgrade</option>
+                <option value="clean">clean</option>
+                <option value="autoremove">autoremove</option>
+            </select>
+            -- Supprime les fichiers de paquets .deb stockés localement
+        </p>
+        <p>
+            sudo apt 
+            <select id="q23-4">
+                <option value="">   </option>
+                <option value="update">update</option>
+                <option value="upgrade">upgrade</option>
+                <option value="clean">clean</option>
+                <option value="autoremove">autoremove</option>
+            </select>
+            -- Supprime les paquets inutiles ou obsolètes
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ23()">Vérifier</button>
+    <div class="feedback" id="feedback-q23"></div>
+</div>
+
+<div class="question-container" id="q24">
+    <div class="question-title">24. Quel shell est connu sous le nom de « Bourne Again Shell » ?</div>
+    <div class="options">
+        <label><input type="radio" name="q24" value="wrong"> Ksh</label>
+        <label><input type="radio" name="q24" value="wrong"> Zsh</label>
+        <label><input type="radio" name="q24" value="correct"> Bash</label>
+        <label><input type="radio" name="q24" value="wrong"> Csh</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q24', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q24"></div>
+</div>
+
+<div class="question-container" id="q25">
+    <div class="question-title">25. Associer le nom de l'environnement graphique et la bibliothèque de développement associée.</div>
+    <div>
+        <p>Boîte à outils GTK pour créer son interface graphique légère. 
+            <select id="q25-1">
+                <option value="">Choisir...</option>
+                <option value="LXDE">LXDE</option>
+                <option value="Gnome">Gnome</option>
+                <option value="KDE">KDE</option>
+            </select>
+        </p>
+        <p><b>GTK</b> (GIMP Toolkit) version 3 et plus 
+            <select id="q25-2">
+                <option value="">Choisir...</option>
+                <option value="LXDE">LXDE</option>
+                <option value="Gnome">Gnome</option>
+                <option value="KDE">KDE</option>
+            </select>
+        </p>
+        <p>La collection de bibliothèques et de frameworks logiciels est conçue pour être utilisée avec des applications basées sur Qt. 
+            <select id="q25-3">
+                <option value="">Choisir...</option>
+                <option value="LXDE">LXDE</option>
+                <option value="Gnome">Gnome</option>
+                <option value="KDE">KDE</option>
+            </select>
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ25()">Vérifier</button>
+    <div class="feedback" id="feedback-q25"></div>
+</div>
+
+<div class="question-container" id="q26">
+    <div class="question-title">26. Si la ligne ci-dessous apparaît dans un fichier de dépôt de paquets Debian, tous les paquets installés via ce dépôt seront au format source et il faudra les compiler sur la machine locale.<br><code>deb http://security.debian.org/ stable/updates main</code></div>
+    <div class="options">
+        <label><input type="radio" name="q26" value="wrong"> Vrai</label>
+        <label><input type="radio" name="q26" value="correct"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q26', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q26"></div>
+</div>
+
+<div class="question-container" id="q27">
+    <div class="question-title">27. Le fichier /etc/apt/sources.list contient la liste des dépôts logiciels à partir desquels apt mets à jour le catalogue, calcule l'arbre des dépendances et récupère les paquets.</div>
+    <div class="options">
+        <label><input type="radio" name="q27" value="correct"> Vrai</label>
+        <label><input type="radio" name="q27" value="wrong"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q27', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q27"></div>
+</div>
+
+<div class="question-container" id="q28">
+    <div class="question-title">28. Pour un gestionnaire de paquets moderne, il est essentiel de gérer les dépendances entre applications et bibiothéques. <br>Parmi les 5 fonctions de base des systèmes Unix, quelle est celle qui correspond à la gestion des dépendances ?</div>
+    <div class="options">
+        <label><input type="radio" name="q28" value="wrong"> La portabilité</label>
+        <label><input type="radio" name="q28" value="wrong"> Les services Internet</label>
+        <label><input type="radio" name="q28" value="correct"> L'utilisation de bibliothèques de développement standard</label>
+        <label><input type="radio" name="q28" value="wrong"> Le fonctionnement multi-tâches du système d'exploitation</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q28', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q28"></div>
+</div>
+
+<div class="question-container" id="q29">
+    <div class="question-title">29. Quelle est la différence entre les deux commandes ci-dessous ?<br><code>sudo apt remove apache2</code><br><code>sudo apt purge apache2</code></div>
+    <div class="options">
+        <label><input type="radio" name="q29" value="wrong"> L'action 'remove' place les binaires, les bibliothèques et les fichiers de configuration dans la corbeille du gestionnaire de paquets tandis que l'action purge supprime directement les binaires, les bibliothèques et les fichiers de configuration.</label>
+        <label><input type="radio" name="q29" value="wrong"> L'action 'purge' supprime les fichiers binaires et les bibliothèques tandis que l'action 'remove' supprime les fichiers binaires, les bibliothèques et les fichiers de configuration.</label>
+        <label><input type="radio" name="q29" value="correct"> L'action 'remove' supprime les fichiers binaires et les bibliothèques tandis que l'action 'purge' supprime les fichiers binaires, les bibliothèques et les fichiers de configuration.</label>
+        <label><input type="radio" name="q29" value="wrong"> Les traitements effectués par les actions 'purge' et 'remove' sont identiques.</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q29', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q29"></div>
+</div>
+
+<div class="question-container" id="q30">
+    <div class="question-title">30. Le rôle de la commande <code>ssh-copy-id</code> est de transférer via le protocole SSH la clé publique de l'utilisateur sur une machine distante.<br>Une fois le transfert effectué, l'authentification sur la machine distante ne demandera plus de mot de passe de l'utilisateur.</div>
+    <div class="options">
+        <label><input type="radio" name="q30" value="correct"> Vrai</label>
+        <label><input type="radio" name="q30" value="wrong"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q30', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q30"></div>
+</div>
+
+<div class="question-container" id="q31">
+    <div class="question-title">31. La couche Shell de la modélisation système assure la fonction de séquencement entre les programmes. Faites correspondre le type d'enchaînement avec sa syntaxe.</div>
+    <div>
+        <p>Enchaînement inconditionnel entre deux programmes 
+            <select id="q31-1">
+                <option value="">   </option>
+                <option value=";">;</option>
+                <option value="||">||</option>
+                <option value="&&">&&</option>
+            </select>
+        </p>
+        <p>Pour que le second programme soit lancé, le premier doit se terminer avec un signal d'erreur 
+            <select id="q31-2">
+                <option value="">   </option>
+                <option value=";">;</option>
+                <option value="||">||</option>
+                <option value="&&">&&</option>
+            </select>
+        </p>
+        <p>Pour que le second programme soit lancé, le premier doit se terminer avec succès 
+            <select id="q31-3">
+                <option value="">   </option>
+                <option value=";">;</option>
+                <option value="||">||</option>
+                <option value="&&">&&</option>
+            </select>
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ31()">Vérifier</button>
+    <div class="feedback" id="feedback-q31"></div>
+</div>
+
+<div class="question-container" id="q32">
+    <div class="question-title">32. Comment analyser le résultat de la commande ci-dessous ?<br><code>dpkg -S $(which htop)</code><br><code>htop: /usr/bin/htop</code></div>
+    <div class="options">
+        <label><input type="radio" name="q32" value="wrong"> Le fichier 'htop' appartient au paquet '/usr/bin/htop'</label>
+        <label><input type="radio" name="q32" value="wrong"> La commande 'dpkg -S' sert à lister les fichiers appartenant à un paquet. Dans l'exemple, la syntaxe '$(which ...)' permet de filtrer les résultats.</label>
+        <label><input type="radio" name="q32" value="correct"> Le fichier binaire '/usr/bin/htop' appartient au paquet 'htop'</label>
+        <label><input type="radio" name="q32" value="wrong"> La commande 'dpkg' effectue une recherche dans les dépôts de paquets de la distribution sur Internet pour vérifier l'existence du fichier binaire '/usr/bin/htop' dans le paquet htop</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q32', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q32"></div>
+</div>
+
+<div class="question-container" id="q33">
+    <div class="question-title">33. À partir des informations de la copie d'écran ci-dessous, la valeur numérique attribuée à l'identifiant utilisateur et à l'identifiant de groupe privé pour newuser est 1001.
+        <pre>
+etu@vm0:~$ sudo adduser newuser
+Ajout de l'utilisateur « newuser » ...
+Ajout du nouveau groupe « newuser » (1002) ...
+Ajout du nouvel utilisateur « newuser » (1002) avec le groupe « newuser » ...
+Création du répertoire personnel « /home/newuser »...
+Copie des fichiers depuis « /etc/skel »...
+Nouveau mot de passe :
+Retapez le nouveau mot de passe :
+passwd: password updated successfully
+Changing the user information for newuser
+Enter the new value, or press ENTER for the default
+    Full Name []:
+    Room Number []:
+    Work Phone []:
+    Home Phone []:
+    Other []:
+Cette information est-elle correcte ? [O/n]
+        </pre>
+    </div>
+    <div class="options">
+        <label><input type="radio" name="q33" value="wrong"> Vrai</label>
+        <label><input type="radio" name="q33" value="correct"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q33', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q33"></div>
+</div>
+
+<div class="question-container" id="q34">
+    <div class="question-title">34. Quel est le rôle de la commande ionice ?</div>
+    <div class="options">
+        <label><input type="radio" name="q34" value="wrong"> Elle permet de redéfinir le niveau de priorité d'un processus vis-à-vis du système de fichiers.</label>
+        <label><input type="radio" name="q34" value="wrong"> Elle permet de redéfinir le niveau de priorité d'un processus vis-à-vis des entrées sorties du sous-système réseau.</label>
+        <label><input type="radio" name="q34" value="wrong"> Elle permet de redéfinir le niveau de priorité d'un processus vis-à-vis du gestionnaire de mémoire RAM.</label>
+        <label><input type="radio" name="q34" value="correct"> Elle permet de redéfinir le niveau de priorité d'un processus vis-à-vis des entrées/sorties du sous-système de stockage.</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q34', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q34"></div>
+</div>
+
+<div class="question-container" id="q35">
+    <div class="question-title">
+        35. Voici un exemple d'affichage de l'état du paquet openvswitch-switch.
+        <pre>
+apt show openvswitch-switch
+Package: openvswitch-switch
+Version: 3.4.0-1+b1
+Priority: optional
+Section: net
+Source: openvswitch (3.4.0-1)
+Maintainer: Debian OpenStack <team+openstack@tracker.debian.org>
+Installed-Size: 8 756 kB
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: kmod | module-init-tools, netbase, openvswitch-common (= 3.4.0-1+b1), procps, python3-netifaces, pyth
+Breaks: openvswitch-common (<< 2.17~)
+Replaces: openvswitch-common (<< 2.17~)
+Homepage: http://openvswitch.org/
+Download-Size: 1 743 kB
+APT-Manual-Installed: yes
+APT-Sources: mirror+file:/etc/apt/mirrors/debian.list trixie/main amd64 Packages
+Description: Open vSwitch switch implementations
+Open vSwitch is a production quality, multilayer, software-based,
+Ethernet virtual switch. It is designed to enable massive network
+automation through programmatic extension, while still supporting
+standard management interfaces and protocols (e.g. NetFlow, IPFIX,
+sFlow, SPAN, RSPAN, CLI, LACP, 802.1ag). In addition, it is designed
+to support distribution across multiple physical servers similar to
+VMware's vNetwork distributed vswitch or Cisco's Nexus 1000V.
+.
+openvswitch-switch provides the userspace components and utilities for the Open vSwitch kernel-based switch.
+        </pre>
+    </div>
+    <div>
+        <p>L'état du paquet est : 
+            <select id="q35-1">
+                <option value="">Choisir...</option>
+                <option value="2.17">2.17</option>
+                <option value="3.4.0-1+b1">3.4.0-1+b1</option>
+                <option value="avant">avant</option>
+                <option value="purgé">purgé</option>
+                <option value="installé">installé</option>
+                <option value="2.38">2.38</option>
+                <option value="après">après</option>
+            </select>
+        </p>
+        <p>Relativement à openvswitch-switch le paquet init-system-helpers doit être installé : 
+            <select id="q35-2">
+                <option value="">Choisir...</option>
+                <option value="2.17">2.17</option>
+                <option value="3.4.0-1+b1">3.4.0-1+b1</option>
+                <option value="avant">avant</option>
+                <option value="purgé">purgé</option>
+                <option value="installé">installé</option>
+                <option value="2.38">2.38</option>
+                <option value="après">après</option>
+            </select>
+        </p>
+        <p>La version actuelle du paquet est : 
+            <select id="q35-3">
+                <option value="">Choisir...</option>
+                <option value="2.17">2.17</option>
+                <option value="3.4.0-1+b1">3.4.0-1+b1</option>
+                <option value="avant">avant</option>
+                <option value="purgé">purgé</option>
+                <option value="installé">installé</option>
+                <option value="2.38">2.38</option>
+                <option value="après">après</option>
+            </select>
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ35()">Vérifier</button>
+    <div class="feedback" id="feedback-q35"></div>
+</div>
+
+<div class="question-container" id="q36">
+    <div class="question-title">36. Quel est le rôle des répertoires de la liste ci-dessous dans la configuration du service de planification des tâches <b>cron</b> ?<br>
+        <pre>
+$ ls -d /etc/cron.*
+/etc/cron.d  /etc/cron.daily  /etc/cron.hourly  /etc/cron.monthly  
+/etc/cron.weekly
+$ cat /etc/crontab
+# /etc/crontab: system-wide crontab
+# Unlike any other crontab you don't have to run the `crontab'
+# command to install the new version when you edit this file
+# and files in /etc/cron.d. These files also have username fields,
+# that none of the other crontabs do.
+SHELL=/bin/sh
+PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+# Example of job definition:
+# .---------------- minute (0 - 59)
+# |  .------------- hour (0 - 23)
+# |  |  .---------- day of month (1 - 31)
+# |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ...
+# |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat
+# |  |  |  |  |
+# *  *  *  *  * user-name command to be executed
+17  *  *  *  *   root    cd / && run-parts --report /etc/cron.hourly
+25  6  *  *  *   root    test -x /usr/sbin/anacron || ( cd / && run-parts --report /etc/cron.daily )
+47  6  *  *  7   root    test -x /usr/sbin/anacron || ( cd / && run-parts --report /etc/cron.weekly )
+52  6  1  *  *   root    test -x /usr/sbin/anacron || ( cd / && run-parts --report /etc/cron.monthly )
+#
+        </pre>
+    </div>
+    <div class="options">
+        <label><input type="radio" name="q36" value="correct"> Les répertoires cron.daily, cron.hourly, cron.monthly et cron.weekly sont destinés à recevoir des scripts qui seront traités à une périodicité définie dans le fichier /etc/crontab.</label>
+        <label><input type="radio" name="q36" value="wrong"> Le répertoire /ect/cron.d/ est destiné à recevoir des scripts qui seront traités à une périodicité définie dans le fichier /ect/crontab.</label>
+        <label><input type="radio" name="q36" value="wrong"> Les répertoires cron.daily, cron.hourly, cron.monthly et cron.weekly sont destinés à recevoir des fichiers de definition de périodicité d'exécution de commandes sans tenir compte des paramètres du fichier /etc/crontab.</label>
+        <label><input type="radio" name="q36" value="wrong"> Le fichier /ect/crontab donne les definitions des commandes qui sont exécutées si un lien symbolique existe dans les répertoires cron.daily, cron.hourly, cron.monthly et cron.weekly.
+    </div>
+    <button class="btn-check" onclick="checkRadio('q36', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q36"></div>
+</div>
+
+<div class="question-container" id="q37">
+    <div class="question-title">37. Complétez la phrase :</div>
+    <div>
+        <p>La commande kill fonctionne avec 
+            <select id="q37-1">
+                <option value="">   </option>
+                <option value="PID">PID (l'identifiant de processus)</option>
+                <option value="nom">le nom</option>
+            </select>
+            pour terminer un processus spécifique, tandis que killall utilise 
+            <select id="q37-2">
+                <option value="">   </option>
+                <option value="PID">PID (l'identifiant de processus)</option>
+                <option value="nom">le nom</option>
+            </select>
+            pour terminer tous les processus portant 
+            <select id="q37-3">
+                <option value="">   </option>
+                <option value="ce nom">ce nom</option>
+                <option value="ce PID">ce PID</option>
+            </select>.
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ37()">Vérifier</button>
+    <div class="feedback" id="feedback-q37"></div>
+</div>
+
+<div class="question-container" id="q38">
+    <div class="question-title">38. La distribution Debian GNU/Linux propose une intégration et une livraison continue de ses paquets fondée sur un système de branches.</div>
+    <div>
+        <p>La branche 
+            <select id="q38-1"><option value="">    </option><option value="Stable">Stable</option><option value="Testing">Testing</option><option value="Unstable">Unstable</option></select>
+            convient aux infrastructures critiques.
+        </p>
+        <p>Les correctifs de sécurité sont publiés 
+            <select id="q38-2"><option value="">    </option><option value="immédiatement">immédiatement</option><option value="avec retard">avec retard</option></select>
+            à partir d'un dépôt dédié.
+        </p>
+        <p>La branche 
+            <select id="q38-3"><option value="">    </option><option value="Stable">Stable</option><option value="Testing">Testing</option><option value="Unstable">Unstable</option></select>
+            correspond à l’infrastructure de test pour des paquets en attente de validation qualité.
+        </p>
+        <p>Les correctifs de sécurité sont publiés 
+            <select id="q38-4"><option value="">    </option><option value="immédiatement">immédiatement</option><option value="avec retard">avec retard (ou non gérés)</option></select>.
+        </p>
+        <p>Les branches 
+            <select id="q38-5"><option value="">    </option><option value="Stable">Stable</option><option value="Testing">Testing</option><option value="Unstable">Unstable (Sid) et Experimental</option></select>
+            correspondent à l'infrastructure de développement utilisée principalement par les développeurs des paquets de la distribution.
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ38()">Vérifier</button>
+    <div class="feedback" id="feedback-q38"></div>
+</div>
+
+<div class="question-container" id="q39">
+    <div class="question-title">39. À partir de la copie d'écran ci-dessous, que peut-on dire des fichiers et répertoires qui seront déposés dans le dossier <b>newhtml</b> ?<br><code>drwxr-s--- 2 root root 4,0K janv. 19 11:18 html</code><br><code>drwxr-s--- 2 etu www-data 4,0K janv. 19 11:18 newhtml</code></div>
+    <div class="options">
+        <label><input type="radio" name="q39" value="correct"> Tous les fichiers et répertoires déposés par le service web <b>www-data</b> auront pour utilisateur propriétaire <b>etu</b> et pour groupe propriétaire <b>www-data</b>.</label>
+        <label><input type="radio" name="q39" value="correct"> Tous les fichiers et répertoires déposés par l'utilisateur <b>etu</b> auront pour utilisateur propriétaire <b>etu</b> et pour groupe propriétaire <b>www-data</b>.</label>
+        <label><input type="radio" name="q39" value="wrong"> Tous les fichiers et répertoires déposés par l'utilisateur <b>etu</b> auront pour utilisateur propriétaire <b>etu</b> et pour groupe propriétaire <b>etu</b>.</label>
+        <label><input type="radio" name="q39" value="wrong"> Tous les fichiers et répertoires déposés par l'utilisateur <b>etu</b> auront pour utilisateur propriétaire <b>www-data</b> et pour groupe propriétaire <b>www-data</b>.</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q39', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q39"></div>
+</div>
+
+<div class="question-container" id="q40">
+    <div class="question-title">40. Quels sont les effets des séquences de touches Ctrl+A et Ctrl+E ?</div>
+    <div class="options">
+        <label><input type="radio" name="q40" value="correct"> Ctrl+A ramène de curseur en début d'instruction tandis que Ctrl+E déplace le curseur en fin de ligne</label>
+        <label><input type="radio" name="q40" value="wrong"> Ctrl+E ramène de curseur en début d'instruction tandis que Ctrl+A déplace le curseur en fin de ligne</label>
+        <label><input type="radio" name="q40" value="wrong"> Ctrl+E et Ctrl+A ont pour effet respectivement de remonter et de redescendre d'une entrée dans l’historique...</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q40', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q40"></div>
+</div>
+
+<div class="question-container" id="q41">
+    <div class="question-title">41. Quels sont les rôles des fichiers /etc/passwd, /etc/group et /etc/shadow sur un système Debian GNU/Linux ?</div>
+    <div>
+        <p>Stocke les mots de passe chiffrés des utilisateurs ainsi que les informations relatives à l'expiration des mots de passe. 
+            <select id="q41-1"><option value="">Choisir...</option><option value="shadow">/etc/shadow</option><option value="passwd">/etc/passwd</option><option value="group">/etc/group</option></select>
+        </p>
+        <p>Stocke les informations de base sur les comptes utilisateurs, comme les noms d'utilisateur, les identifiants numériques, le choix de shell et les répertoires personnels. 
+            <select id="q41-2"><option value="">Choisir...</option><option value="shadow">/etc/shadow</option><option value="passwd">/etc/passwd</option><option value="group">/etc/group</option></select>
+        </p>
+        <p>Contient la liste des groupes du système et leurs membres, permettant de gérer les permissions collectives. 
+            <select id="q41-3"><option value="">Choisir...</option><option value="shadow">/etc/shadow</option><option value="passwd">/etc/passwd</option><option value="group">/etc/group</option></select>
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ41()">Vérifier</button>
+    <div class="feedback" id="feedback-q41"></div>
+</div>
+
+<div class="question-container" id="q42">
+    <div class="question-title">42. La personnalisation d'un compte utilisateur Linux s'effectue à trois niveaux distincts, appliqués dans un ordre précis. Placez par ordre les phrases :</div>
+    <div class="order-item">
+        <select id="q42-1">
+            <option value="0">Position</option>
+            <option value="1">1 (Premier)</option>
+            <option value="2">2 (Deuxième)</option>
+            <option value="3">3 (Troisième)</option>
+        </select>
+        Les fichiers au niveau système /etc/???? et /etc/???? sont lus. Ils définissent des paramètres globaux pour tous les utilisateurs du système.
+    </div>
+    <div class="order-item">
+        <select id="q42-2">
+            <option value="0">Position</option>
+            <option value="1">1 (Premier)</option>
+            <option value="2">2 (Deuxième)</option>
+            <option value="3">3 (Troisième)</option>
+        </select>
+        Lors de la création du compte, les fichiers du répertoire /etc/???? sont copiés dans le répertoire personnel du nouvel utilisateur. Ces fichiers servent de modèles pour la configuration initiale.
+    </div>
+    <div class="order-item">
+        <select id="q42-3">
+            <option value="0">Position</option>
+            <option value="1">1 (Premier)</option>
+            <option value="2">2 (Deuxième)</option>
+            <option value="3">3 (Troisième)</option>
+        </select>
+        Les fichiers de configuration personnels de l'utilisateur permettent une personnalisation fine de l'environnement spécifique à chaque utilisateur, surchargeant les paramètres définis aux niveaux précédents.
+    </div>
+    <button class="btn-check" onclick="checkQ42()">Vérifier</button>
+    <div class="feedback" id="feedback-q42"></div>
+</div>
+
+<div class="question-container" id="q43">
+    <div class="question-title">
+        43. À partir des informations de la copie d'écran ci-dessous, l'utilisateur <b>etu</b> a le droit de consulter les journaux du service web.
+        <pre>
+etu@vm0:~$ id
+uid=1000(etu) gid=1000(etu) groupes=1000(etu),4(adm),24(cdrom),25(floppy),27(sudo),29(audio),...
+
+etu@vm0:~$ ls -lAh /var/log/apache2/
+total 8,0K
+-rw-r----- 1 root adm  271  4 déc.  18:34 access.log
+-rw-r----- 1 root adm 2,8K  4 déc.  2023 error.log
+-rw-r----- 1 root adm    0  4 déc.  16:43 other_vhosts_access.log
+        </pre>
+    </div>
+    <div class="options">
+        <label><input type="radio" name="q43" value="correct"> Vrai</label>
+        <label><input type="radio" name="q43" value="wrong"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q43', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q43"></div>
+</div>
+
+<div class="question-container" id="q44">
+    <div class="question-title">44. Complète</div>
+    <div>
+        <p>
+            PAM (<i>Pluggable Authentication Modules</i>) est une 
+            <select id="q44-1"><option value="">    </option><option value="biblio">suite de bibliothèques</option><option value="app">application</option></select>
+            qui permet aux administrateurs système Linux de configurer de manière 
+            <select id="q44-2"><option value="">    </option><option value="flexible">flexible et centralisée</option><option value="rigide">rigide et décentralisée</option></select>
+            les méthodes d'authentification des utilisateurs pour diverses applications et services, 
+            <select id="q44-3"><option value="">    </option><option value="sans">sans avoir</option><option value="avec">en devant</option></select>
+            à modifier le code de ces derniers.
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ44()">Vérifier</button>
+    <div class="feedback" id="feedback-q44"></div>
+</div>
+
+<div class="question-container" id="q45">
+    <div class="question-title">45. Quelle est la condition à satisfaire pour que l'utilisateur normal <b>etu</b> puisse utiliser la commande <b>sudo</b> ?</div>
+    <div class="options">
+        <label><input type="radio" name="q45" value="correct"> L'utilisateur normal etu doit appartenir au groupe système sudo pour exécuter une commande avec les droits de l'administrateur système root.</label>
+        <label><input type="radio" name="q45" value="wrong"> L'utilisateur normal etu doit appartenir au groupe système sudo pour ouvrir une session avec les droits de l'administrateur système root.</label>
+        <label><input type="radio" name="q45" value="wrong"> L'utilisateur normal etu doit appartenir au groupe des utilisateurs sudoers pour exécuter une commande avec les droits de l'administrateur système root.</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q45', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q45"></div>
+</div>
+
+<div class="question-container" id="q46">
+    <div class="question-title">46. Quel est le classement correct des fonctions d'un démon de journalisation système <b>syslog</b> ?<br>Veuillez choisir une réponse.</div>
+    <div class="options">
+        <label><input type="radio" name="q46" value="wrong">
+            1.collecte directe des messages par la destination<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.traitement par le démon<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.envoi des résultats vers le tableau de bord du système de gestion des incidents<br>
+        </label>
+        <label><input type="radio" name="q46" value="wrong">
+            1.réception des messages à destination<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.traitement par le démon<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.collecte par le système de supervision<br>
+        </label>
+        <label><input type="radio" name="q46" value="correct">
+            1.collecte des messages à partir d'une sonde<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.traitement des messages par le démon<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.envoi des résultats vers une destination<br>
+        </label>
+        <label><input type="radio" name="q46" value="wrong">
+            1.traitement des messages au niveau d'une sonde<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.collecte des messages par le démon<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.envoi des résultats vers une destination<br>
+        </label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q46', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q46"></div>
+</div>
+
+<div class="question-container" id="q47">
+    <div class="question-title">47. Faites correspondre la définition à chaque terme du célèbre triplet AAA</div>
+    <div>
+        <p>Processus de vérification de l'identité d'un utilisateur ou d'un système. 
+            <select id="q47-1"><option value="">Choisir...</option><option value="authentification">Authentification</option><option value="autorisation">Autorisation</option><option value="traçabilité">Traçabilité</option></select>
+        </p>
+        <p>Détermination des droits d'accès et des privilèges accordés à un utilisateur authentifié.
+            <select id="q47-2"><option value="">Choisir...</option><option value="authentification">Authentification</option><option value="autorisation">Autorisation</option><option value="traçabilité">Traçabilité</option></select>
+        </p>
+        <p>Suivi et enregistrement des activités et de l'utilisation des ressources par les utilisateurs.
+            <select id="q47-3"><option value="">Choisir...</option><option value="authentification">Authentification</option><option value="autorisation">Autorisation</option><option value="traçabilité">Traçabilité</option></select>
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ47()">Vérifier</button>
+    <div class="feedback" id="feedback-q47"></div>
+</div>
+
+<div class="question-container" id="q48">
+    <div class="question-title">
+        48. Dans la liste ci-dessous, quelle commande a été utilisée pour modifier le masque des permissions du fichier <b>wpa_supplicant.conf</b> ?
+        <pre>
+$ ls -lAh /etc/wpa_supplicant/wpa_supplicant.conf
+-rw------- 1 root root 80 janv. 18 10:17 /etc/wpa_supplicant/wpa_supplicant.conf
+        </pre>
+    </div>
+    <div class="options">
+        <label><input type="radio" name="q48" value="wrong"> # chmod 700</label>
+        <label><input type="radio" name="q48" value="wrong"> $ sudo chmod 644</label>
+        <label><input type="radio" name="q48" value="correct"> sudo chmod 600</label>
+        <label><input type="radio" name="q48" value="wrong"> chmod 600</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q48', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q48"></div>
+</div>
+
+<div class="question-container" id="q49">
+    <div class="question-title">
+        49. Dans la liste ci-dessous, quelle commande a été utilisée pour modifier le masque des permissions du fichier <b>wpa_supplicant.conf</b> ?
+        <pre>
+umask 0027
+touch newfile
+ls -l newfile
+        </pre>
+    </div>
+    <div class="options">
+        <label><input type="radio" name="q49" value="wrong"> <code>-rw-r--r-- 1 etu etu 0 2 déc. 08:34 newfile</code></label>
+        <label><input type="radio" name="q49" value="wrong"> <code>-rw-r--rwx 1 etu etu 0 2 déc. 08:34 newfile</code></label>
+        <label><input type="radio" name="q49" value="correct"> <code>-rw-r----- 1 etu etu 0 2 déc. 08:34 newfile</code></label>
+        <label><input type="radio" name="q49" value="wrong"> <code>-rwxr-xrwx 1 etu etu 0 2 déc. 08:34 newfile</code></label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q49', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q49"></div>
+</div>
+
+<div class="question-container" id="q50">
+    <div class="question-title">50. Complète</div>
+    <div>
+        <p>
+            Les opérateurs rediractions > et >> sont des outils
+            <select id="q50-1">
+                <option value="">    </option>
+                <option value="puissants">puissants</option>
+                <option value="fichier">un fichier</option>
+                <option value="écrasant">écrasant</option>
+                <option value="ajoute">ajoute</option>
+                <option value="à la fin">à la fin</option>
+            </select>
+            pour contrôler la sortie des commandes.<br>
+            L'opérateur > redirige la sortie standard vers
+            <select id="q50-2">
+            <option value="">    </option>
+                <option value="puissants">puissants</option>
+                <option value="fichier">un fichier</option>
+                <option value="écrasant">écrasant</option>
+                <option value="ajoute">ajoute</option>
+                <option value="à la fin">à la fin</option></select>
+            en 
+            <select id="q50-3"><option value="">    </option>
+                <option value="puissants">puissants</option>
+                <option value="fichier">un fichier</option>
+                <option value="écrasant">écrasant</option>
+                <option value="ajoute">ajoute</option>
+                <option value="à la fin">à la fin</option></select>
+            son contenu, tandis que >>
+            <select id="q50-4"><option value="">    </option>
+                <option value="puissants">puissants</option>
+                <option value="fichier">un fichier</option>
+                <option value="écrasant">écrasant</option>
+                <option value="ajoute">ajoute</option>
+                <option value="à la fin">à la fin</option></select>
+            la sortie
+            <select id="q50-5"><option value="">    </option>
+                <option value="puissants">puissants</option>
+                <option value="fichier">un fichier</option>
+                <option value="écrasant">écrasant</option>
+                <option value="ajoute">ajoute</option>
+                <option value="à la fin">à la fin</option></select>
+            du fichier sans effacer son contenu précédent.
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ50()">Vérifier</button>
+    <div class="feedback" id="feedback-q50"></div>
+</div>
+
+<div class="question-container" id="q51">
+    <div class="question-title">51. La licence BSD autorise la création de versions propriétaires.</div>
+    <div class="options">
+        <label><input type="radio" name="q51" value="correct"> Vrai</label>
+        <label><input type="radio" name="q51" value="wrong"> Faux</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q51', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q51"></div>
+</div>
+
+<div class="question-container" id="q52">
+    <div class="question-title">52. Associez chaque fonction du noyau/kernel à sa description correcte</div>
+    <div>
+        <p>Gestion de l'ordonnancement des tâches 
+            <select id="q52-1"><option value="">Choisir...</option><option value="Mémoire">Mémoire</option><option value="Séquencement">Séquencement entre processus</option><option value="Entrées/Sorties">Entrées/Sorties</option><option value="Temps processeur">Temps processeur</option></select>
+        </p>
+        <p>Gestion des périphériques et des flux de données 
+            <select id="q52-2"><option value="">Choisir...</option><option value="Mémoire">Mémoire</option><option value="Séquencement">Séquencement entre processus</option><option value="Entrées/Sorties">Entrées/Sorties</option><option value="Temps processeur">Temps processeur</option></select>
+        </p>
+        <p>Allocation et gestion de la mémoire virtuelle 
+            <select id="q52-3"><option value="">Choisir...</option><option value="Mémoire">Mémoire</option><option value="Séquencement">Séquencement entre processus</option><option value="Entrées/Sorties">Entrées/Sorties</option><option value="Temps processeur">Temps processeur</option></select>
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ52()">Vérifier</button>
+    <div class="feedback" id="feedback-q52"></div>
+</div>
+
+<div class="question-container" id="q53">
+    <div class="question-title">53. Complétez les concepts clés du noyau Linux</div>
+    <div>
+        <p>
+            <select id="q53-1"><option value="">    </option><option value="Mémoire">Mémoire virtuelle</option><option value="Pagination">Pagination</option><option value="mode">mode protégé i386</option></select>
+             : Gestion avancée de la mémoire 
+        </p>
+        <p>
+            <select id="q53-2"><option value="">    </option><option value="Multitâche">Multitâche</option><option value="Pagination">Pagination</option><option value="mode">mode protégé i386</option></select>
+             : Gestion des tâches et du temps CPU
+        </p>
+        <p>
+            <select id="q53-3"><option value="">    </option><option value="Préemption">Préemption</option><option value="Pagination">Pagination</option><option value="mode">mode protégé i386</option></select>
+             : Interruption d'un processus par un autre de priorité plus élevée
+        </p>
+    </div>
+    <button class="btn-check" onclick="checkQ53()">Vérifier</button>
+    <div class="feedback" id="feedback-q53"></div>
+</div>
+
+<div class="question-container" id="q54">
+    <div class="question-title">54. Dans la liste suivante, quelle est la couche de la modélisation du système d'exploitation responsable du pilotage des composants des interfaces réseau d'un système physique ou virtuel ?</div>
+    <div class="options">
+        <label><input type="radio" name="q54" value="wrong"> Couche application</label>
+        <label><input type="radio" name="q54" value="correct"> Couche noyau ou kernel</label>
+        <label><input type="radio" name="q54" value="wrong"> couche shell</label>
+        <label><input type="radio" name="q54" value="wrong"> couche physique</label>
+        <label><input type="radio" name="q54" value="wrong"> couche session</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q54', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q54"></div>
+</div>
+
+<div class="question-container" id="q55">
+    <div class="question-title">55. La représentation graphique historique d'un système d'exploitation comprend 3 cercles imbriqués communément appelés</div>
+    <div class="options">
+        <label><input type="radio" name="q55" value="correct"> Kernel, Shell, Application</label>
+        <label><input type="radio" name="q55" value="wrong"> Coeur, Distribution, Accès</label>
+        <label><input type="radio" name="q55" value="wrong"> Physique, Liaison, Réseau</label>
+        <label><input type="radio" name="q55" value="wrong"> Coeur, Application, Shell</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q55', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q55"></div>
+</div>
+
+<div class="question-container" id="q56">
+    <div class="question-title">56. Quelle est la différence entre virtualisation et para-virtualisation ?</div>
+    <div class="options">
+        <label><input type="radio" name="q56" value="wrong"> La para-virtualisation impose une émulation logicielle du matériel du système virtualisé tandis que la virtualisation utilise des canaux de communication dédiés fournis par le système hôte</label>
+        <label><input type="radio" name="q56" value="correct"> La virtualisation impose une émulation logicielle du matériel du système virtualisé tandis que la para-virtualisation utilise des canaux de communication dédiés fournis par l'architecture matérielle du système hôte</label>
+        <label><input type="radio" name="q56" value="wrong"> La para-virtualisation impose une émulation logicielle du matériel du système hôte tandis que la virtualisation utilise des canaux de communication dédiés fournis par l'architecture du système virtualisé</label>
+        <label><input type="radio" name="q56" value="wrong"> Il n'y a pas de différence entre virtualisation et para-virtualisation puisqu'il s'agit de terminologie commerciale</label>
+    </div>
+    <button class="btn-check" onclick="checkRadio('q56', 'correct')">Vérifier</button>
+    <div class="feedback" id="feedback-q56"></div>
+</div>
+</body>
+</html>
